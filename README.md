@@ -1,0 +1,2 @@
+tesowa wiaodmosc
+hejka
